@@ -134,13 +134,13 @@ body {
 
 .list .team-name {
   color: var(--title-text-color);
-  font-size: var(--font-size)
+  font-size: var(--font-size);
   font-weight: 500;
 }
 
 .list .team-role {
   color: var(--primary-text-color);
-  font-size: var(--font-size)
+  font-size: var(--font-size);
 }
 
 .nav {
@@ -171,7 +171,7 @@ body {
 }
 
 .navigation-button {
-  font-size: var(--font-size)
+  font-size: var(--font-size);
   font-weight: 500;
   line-height: 1.63;
   color: var(--title-text-color);
@@ -186,7 +186,7 @@ body {
 }
 
 .portfolio-text {
-  font-size: var(--font-size)
+  font-size: var(--font-size);
   line-height: 1.88;
   letter-spacing: 0.03em;
   color: var(--primary-text-color);
